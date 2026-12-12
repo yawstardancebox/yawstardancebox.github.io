@@ -148,6 +148,14 @@ body.light-mode .hero {
     line-height: 1.6;
 }
 
+.download-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
 .btn-cta {
     background-color: var(--primary-color);
     color: #050a14;
@@ -165,6 +173,17 @@ body.light-mode .hero {
 .btn-cta:hover {
     box-shadow: 0 10px 30px rgba(0, 210, 255, 0.4);
     transform: translateY(-2px);
+}
+
+.btn-cta.btn-android {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1.5px solid var(--primary-color);
+}
+
+.btn-cta.btn-android:hover {
+    background-color: rgba(0, 210, 255, 0.12);
+    box-shadow: 0 10px 25px rgba(0, 210, 255, 0.22);
 }
 
 .version-info {
